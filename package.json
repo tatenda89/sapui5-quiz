@@ -1,0 +1,5 @@
+{
+  "name":"sapui5-quiz","version":"1.0.0","private":true,
+  "scripts":{"start":"ui5 serve --open index.html","build":"ui5 build --clean-dest"},
+  "devDependencies":{"@ui5/cli":"^4.0.0"}
+}

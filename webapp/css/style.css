@@ -1,0 +1,6 @@
+.screen.sapMPage {background:linear-gradient(155deg,#102846,#154d83) top/100% 15rem no-repeat,#eef3f9}
+.shell {max-width:42rem;margin:auto;padding:clamp(1rem,6vw,4rem) 1rem}
+.brand.sapMText {color:white;font-weight:bold;letter-spacing:.15em;font-size:.8rem;margin-bottom:1.4rem}
+.card {background:white;border-radius:1.25rem;box-shadow:0 12px 40px #132e501c;padding:clamp(1rem,5vw,2.4rem)}
+.card .sapMRb {background:#f4f7fb;border-radius:.6rem;margin-bottom:.4rem}
+.card .sapMRbSel {background:#dceeff;box-shadow:inset 0 0 0 1px #0070d2}

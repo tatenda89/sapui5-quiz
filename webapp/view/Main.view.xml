@@ -1,0 +1,29 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" displayBlock="true" controllerName="dev.quiz.controller.Main">
+  <App><Page showHeader="false" class="screen">
+    <VBox class="shell">
+      <Text text="SAPUI5   /   DEVELOPER QUIZ" class="brand"/>
+      <VBox class="card" busy="{/loading}">
+        <MessageStrip visible="{/error}" text="Could not load questions. Check model/questions.json and refresh." type="Error"/>
+        <VBox visible="{/playing}">
+          <HBox justifyContent="SpaceBetween">
+            <Text text="Question {/number} of {/total}"/>
+            <ObjectStatus text="Score  {/score}" state="Information" inverted="true"/>
+          </HBox>
+          <ProgressIndicator percentValue="{/progress}" showValue="false" state="Information" class="sapUiSmallMarginBottom"/>
+          <ObjectStatus text="{/q/topic}" state="Information"/>
+          <Title level="H1" wrapping="true" text="{/q/prompt}" class="sapUiSmallMarginTopBottom"/>
+          <RadioButtonGroup id="choices" columns="1" width="100%" selectedIndex="-1" select=".onPick" enabled="{= !${/checked} }" buttons="{/q/options}">
+            <RadioButton text="{}" width="100%"/>
+          </RadioButtonGroup>
+          <MessageStrip visible="{/checked}" text="{/feedback}" type="{/kind}" showIcon="true" class="sapUiSmallMarginTop"/>
+          <Button text="{/action}" enabled="{/ready}" type="Emphasized" width="100%" press=".onAction" class="sapUiMediumMarginTop"/>
+        </VBox>
+        <VBox visible="{/done}">
+          <ObjectStatus text="Quiz complete" state="Success" icon="sap-icon://complete"/>
+          <Title text="{/score} out of {/total} correct" level="H1" class="sapUiMediumMarginTopBottom"/>
+          <Button text="Try again" press=".onRestart" type="Emphasized" width="100%"/>
+        </VBox>
+      </VBox>
+    </VBox>
+  </Page></App>
+</mvc:View>
